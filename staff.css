@@ -1,0 +1,191 @@
+/* --- Staff Portal Base --- */
+.staff-portal-body {
+  background-color: #f8f9fa; /* Soft light background */
+  display: flex;
+  min-height: 100vh;
+  margin: 0;
+  color: #2d3436;
+}
+
+/* --- Sidebar --- */
+.staff-sidebar {
+  width: 280px;
+  background: #ffffff;
+  border-right: 1px solid #eee;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: var(--primary);
+  margin-bottom: 50px;
+  padding-left: 15px;
+}
+
+.sidebar-brand i {
+  color: var(--accent);
+}
+
+.sidebar-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 18px;
+  text-decoration: none;
+  color: #636e72;
+  font-weight: 600;
+  font-size: 0.95rem;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  background: rgba(197, 160, 89, 0.1);
+  color: var(--accent);
+}
+
+.logout-link {
+  margin-top: auto;
+  color: #ff7675;
+}
+
+/* --- Main Content --- */
+.staff-content {
+  flex: 1;
+  padding: 40px 60px;
+  overflow-y: auto;
+}
+
+.staff-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.staff-badge {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 6px 15px;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.staff-badge img {
+  width: 32px;
+  border-radius: 50%;
+}
+
+/* --- Status Overview Cards --- */
+.status-overview {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.status-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.03);
+  border-bottom: 4px solid #ddd;
+}
+
+.status-card.available {
+  border-color: #55efc4;
+}
+.status-card.occupied {
+  border-color: var(--accent);
+}
+.status-card.cleaning {
+  border-color: #fab1a0;
+}
+
+.status-card .count {
+  font-size: 2.5rem;
+  font-weight: 800;
+  display: block;
+}
+.status-card .label {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #b2bec3;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* --- Table Styling --- */
+.table-container {
+  background: white;
+  border-radius: 24px;
+  padding: 30px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.03);
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.staff-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.staff-table th {
+  padding: 15px;
+  font-size: 0.8rem;
+  color: #b2bec3;
+  text-transform: uppercase;
+  border-bottom: 1px solid #eee;
+}
+.staff-table td {
+  padding: 20px 15px;
+  border-bottom: 1px solid #f9f9f9;
+  font-size: 0.95rem;
+}
+
+/* --- Status Badges --- */
+.badge {
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.status-occupied {
+  background: rgba(197, 160, 89, 0.1);
+  color: var(--accent);
+}
+.status-available {
+  background: rgba(85, 239, 196, 0.1);
+  color: #00b894;
+}
+.status-cleaning {
+  background: rgba(250, 177, 160, 0.1);
+  color: #e17055;
+}

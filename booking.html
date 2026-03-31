@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Your Stay | LuxeStay</title>
+    <link rel="stylesheet" href="booking.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="light-booking-theme">
+    <nav class="navbar-light">
+      <div class="nav-container">
+        <div class="logo">LUXESTAY<span>.</span></div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="#" class="active">Reservations</a>
+          <a href="login.html" class="btn-staff">Staff Portal</a>
+        </div>
+      </div>
+    </nav>
+
+    <main class="booking-split">
+      <section class="visual-panel">
+        <div class="image-overlay">
+          <div class="floating-info">
+            <span class="badge">Top Rated 2026</span>
+            <h2>
+              Experience <br />
+              Pure Elegance.
+            </h2>
+            <p>
+              From 1BHK studios to our signature Luxury Duplex, find the space
+              that speaks to you.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="form-panel">
+        <div class="booking-form-wrapper">
+          <div class="form-header">
+            <h3>Confirm Your Stay</h3>
+            <p>Enter your details below to secure your room.</p>
+          </div>
+
+          <form id="mainBookingForm">
+            <div class="room-grid-select">
+              <label class="room-pill">
+                <input
+                  type="radio"
+                  name="roomType"
+                  value="89"
+                  checked
+                  onclick="updatePrice(89, '1BHK Studio')"
+                />
+                <span>1BHK Studio</span>
+              </label>
+              <label class="room-pill">
+                <input
+                  type="radio"
+                  name="roomType"
+                  value="149"
+                  onclick="updatePrice(149, '2BHK Executive')"
+                />
+                <span>2BHK Executive</span>
+              </label>
+              <label class="room-pill">
+                <input
+                  type="radio"
+                  name="roomType"
+                  value="299"
+                  onclick="updatePrice(299, 'Luxury Duplex')"
+                />
+                <span>Luxury Duplex</span>
+              </label>
+            </div>
+
+            <div class="input-stack">
+              <div class="field">
+                <label><i data-lucide="user"></i> Full Name</label>
+                <input type="text" placeholder="e.g. Vaibhav Rathod" required />
+              </div>
+
+              <div class="field-row">
+                <div class="field">
+                  <label><i data-lucide="calendar"></i> Check-in</label>
+                  <input type="date" required />
+                </div>
+                <div class="field">
+                  <label><i data-lucide="log-out"></i> Check-out</label>
+                  <input type="date" required />
+                </div>
+              </div>
+            </div>
+
+            <div class="price-summary-card">
+              <div class="summary-line">
+                <span id="selectedRoomText">1BHK Studio</span>
+                <span id="basePriceText">$89</span>
+              </div>
+              <div class="summary-line">
+                <span>Taxes & Fees</span>
+                <span>$11</span>
+              </div>
+              <div class="total-line">
+                <span>Grand Total</span>
+                <span id="totalPriceText">$100</span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn-book-now">
+              Confirm Reservation
+              <i data-lucide="arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      lucide.createIcons();
+
+      function updatePrice(price, name) {
+        document.getElementById("selectedRoomText").innerText = name;
+        document.getElementById("basePriceText").innerText = `$${price}`;
+        document.getElementById("totalPriceText").innerText = `$${price + 11}`;
+      }
+    </script>
+  </body>
+</html>

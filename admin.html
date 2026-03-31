@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Staff Dashboard | LuxeStay Analytics</title>
+    <link rel="stylesheet" href="admin.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="admin-body">
+    <aside class="sidebar">
+      <div class="sidebar-logo">LUXESTAY<span>.</span></div>
+      <nav class="side-nav">
+        <a href="#" class="nav-item active"
+          ><i data-lucide="layout-dashboard"></i> Dashboard</a
+        >
+        <a href="#" class="nav-item"><i data-lucide="calendar"></i> Bookings</a>
+        <a href="staff.html" class="nav-item"
+          ><i data-lucide="bed"></i> Room Status</a
+        >
+        <a href="#" class="nav-item"
+          ><i data-lucide="trending-up"></i> Revenue</a
+        >
+        <a href="index.html" class="nav-item logout"
+          ><i data-lucide="log-out"></i> Exit Portal</a
+        >
+      </nav>
+    </aside>
+
+    <main class="dashboard-main">
+      <header class="dash-header">
+        <div class="welcome-text">
+          <h1>Revenue Analytics</h1>
+          <p>Welcome back, Admin. Here is your hotel's performance today.</p>
+        </div>
+        <div class="user-profile">
+          <img
+            src="https://ui-avatars.com/api/?name=Admin&background=c5a059&color=fff"
+            alt="Admin"
+          />
+        </div>
+      </header>
+
+      <div class="metrics-grid">
+        <div class="metric-card">
+          <div class="m-icon"><i data-lucide="dollar-sign"></i></div>
+          <div class="m-data">
+            <span class="label">Total Revenue</span>
+            <h3>$12,840.00</h3>
+          </div>
+        </div>
+        <div class="metric-card">
+          <div class="m-icon"><i data-lucide="users"></i></div>
+          <div class="m-data">
+            <span class="label">Total Bookings</span>
+            <h3>142</h3>
+          </div>
+        </div>
+        <div class="metric-card">
+          <div class="m-icon"><i data-lucide="home"></i></div>
+          <div class="m-data">
+            <span class="label">Occupancy Rate</span>
+            <h3>84%</h3>
+          </div>
+        </div>
+      </div>
+
+      <div class="charts-container">
+        <div class="chart-box main-chart">
+          <div class="chart-header">
+            <h4>Monthly Revenue Growth</h4>
+            <span class="badge-growth">+12% vs last month</span>
+          </div>
+          <canvas id="revenueChart"></canvas>
+        </div>
+        <div class="chart-box donut-chart">
+          <h4>Popular Room Types</h4>
+          <canvas id="roomDistChart"></canvas>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      lucide.createIcons();
+
+      // 1. Line Chart for Revenue
+      const ctx1 = document.getElementById("revenueChart").getContext("2d");
+      new Chart(ctx1, {
+        type: "line",
+        data: {
+          labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
+          datasets: [
+            {
+              label: "Revenue ($)",
+              data: [5000, 7000, 6500, 9000, 11000, 12840],
+              borderColor: "#c5a059", // Your Gold color
+              backgroundColor: "rgba(197, 160, 89, 0.1)",
+              fill: true,
+              tension: 0.4,
+            },
+          ],
+        },
+      });
+
+      // 2. Donut Chart for Rooms
+      const ctx2 = document.getElementById("roomDistChart").getContext("2d");
+      new Chart(ctx2, {
+        type: "doughnut",
+        data: {
+          labels: ["1BHK", "2BHK", "Luxury Duplex"],
+          datasets: [
+            {
+              data: [45, 35, 20],
+              backgroundColor: ["#2d3436", "#c5a059", "#e0e0e0"],
+              borderWidth: 0,
+            },
+          ],
+        },
+        options: { cutout: "70%" },
+      });
+    </script>
+  </body>
+</html>

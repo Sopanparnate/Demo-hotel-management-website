@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LuxeStay | Hotel Management</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="logo">LUXESTAY<span>.</span></div>
+      <ul class="nav-links">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="room.html">Rooms</a></li>
+        <li><a href="admin.html">Analytics</a></li>
+        <li><a href="login.html" class="btn-login">Staff Login</a></li>
+      </ul>
+    </nav>
+
+    <header class="hero">
+      <div class="hero-overlay">
+        <div class="hero-content">
+          <h1>
+            Experience Serenity <br />
+            In Every Stay.
+          </h1>
+          <p>
+            Manage bookings, track revenue, and oversee operations with
+            elegance.
+          </p>
+
+          <div class="booking-bar">
+            <div class="input-group">
+              <label>Check In</label>
+              <input type="date" />
+            </div>
+            <div class="input-group">
+              <label>Room Type</label>
+              <select>
+                <option>1BHK Single</option>
+                <option>2BHK Family</option>
+                <option>Luxury Duplex</option>
+              </select>
+            </div>
+            <button class="btn-search">Check Availability</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="rooms-section" id="rooms">
+      <div class="section-title">
+        <h2>Our Room Categories</h2>
+        <p>Explore our 1BHK, 2BHK, and Duplex options</p>
+      </div>
+
+      <div class="room-grid">
+        <div class="room-card">
+          <div
+            class="room-img"
+            style="
+              background-image: url(&quot;https://images.unsplash.com/photo-1631049307264-da0ec9d70304?auto=format&fit=crop&q=80&w=500&quot;);
+            "
+          ></div>
+          <div class="room-info">
+            <h3>Premium 1BHK</h3>
+            <p>
+              Perfect for solo travelers or couples. High-speed Wi-Fi included.
+            </p>
+            <div class="room-meta">
+              <span><i data-lucide="wifi"></i> WiFi</span>
+              <span><i data-lucide="wind"></i> AC</span>
+            </div>
+            <div class="room-footer">
+              <span class="price">$89<span>/night</span></span>
+              <button class="btn-book">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="room-card">
+          <div
+            class="room-img"
+            style="
+              background-image: url(&quot;https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&q=80&w=500&quot;);
+            "
+          ></div>
+          <div class="room-info">
+            <h3>Executive 2BHK</h3>
+            <p>
+              Spacious living for families with 24/7 room service and
+              kitchenette.
+            </p>
+            <div class="room-meta">
+              <span><i data-lucide="coffee"></i> Breakfast</span>
+              <span><i data-lucide="tv"></i> Smart TV</span>
+            </div>
+            <div class="room-footer">
+              <span class="price">$149<span>/night</span></span>
+              <button class="btn-book">Book Now</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="room-card highlight">
+          <div
+            class="room-img"
+            style="
+              background-image: url(&quot;https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=500&quot;);
+            "
+          ></div>
+          <div class="room-info">
+            <span class="badge">Most Popular</span>
+            <h3>Luxury Duplex</h3>
+            <p>Two-story luxury with a private balcony and premium minibar.</p>
+            <div class="room-meta">
+              <span><i data-lucide="layers"></i> Two Floors</span>
+              <span><i data-lucide="pocket"></i> Private Safe</span>
+            </div>
+            <div class="room-footer">
+              <span class="price">$299<span>/night</span></span>
+              <button class="btn-book">Book Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="faq-section" id="faq">
+      <div class="section-title">
+        <span class="sub-title">Got Questions?</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-container">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What are the check-in and check-out timings?</span>
+            <i data-lucide="chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Our standard check-in time is 2:00 PM and check-out is at 11:00
+              AM. Early check-in or late check-out can be requested but is
+              subject to room availability.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Do you offer monthly rates for long stays?</span>
+            <i data-lucide="chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Yes! We provide special monthly revenue packages for our 1BHK and
+              2BHK units. Please contact the front desk via the Staff Login
+              portal for a personalized quote.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Are the Duplex rooms family-friendly?</span>
+            <i data-lucide="chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Absolutely. Our Luxury Duplex rooms feature two floors of living
+              space, making them ideal for families who desire both privacy and
+              togetherness.
+            </p>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Is high-speed Wi-Fi available in all room types?</span>
+            <i data-lucide="chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            <p>
+              Complimentary high-speed Wi-Fi is standard across all categories,
+              from our Single rooms to the Executive Duplex suites.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="luxe-footer-light">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <div class="logo">LUXESTAY<span>.</span></div>
+          <p>
+            Elevating the stay experience with premium 1BHK, 2BHK, and Luxury
+            suites. Designed for comfort, built for elegance.
+          </p>
+          <div class="hotel-status">
+            <span class="status-dot"></span> Available 24/7 in Nagpur
+          </div>
+        </div>
+
+        <div class="footer-developers">
+  <h4 class="section-title">Project Architects</h4>
+  <div class="dev-grid">
+    
+    <div class="dev-card">
+      <p class="dev-role">Full-Stack Engineer</p>
+      <h5 class="dev-name">Vaibhav Rathod</h5>
+      <div class="dev-social-links">
+        <a href="#" class="social-icon github" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="#" class="social-icon insta" title="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="#" class="social-icon linked" title="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="mailto:dev1@gmail.com" class="social-icon mail" title="Gmail">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="dev-card">
+      <p class="dev-role">Full-Stack Engineer</p>
+      <h5 class="dev-name">Sopan Parnate</h5>
+      <div class="dev-social-links">
+        <a href="#" class="social-icon github" title="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="#" class="social-icon insta" title="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="#" class="social-icon linked" title="LinkedIn">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="mailto:dev2@gmail.com" class="social-icon mail" title="Gmail">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+      </div>
+
+      <div class="footer-bottom-light">
+        <div class="bottom-content">
+          <p>&copy; 2026 LuxeStay. Designed & Coded with Passion.</p>
+          <ul class="footer-mini-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="staff.html">Staff Portal</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Initialize Lucide Icons
+      lucide.createIcons();
+    </script>
+    <script src="script.js"></script>
+  </body>
+</html>

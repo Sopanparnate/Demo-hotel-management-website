@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Staff Login | LuxeStay Portal</title>
+    <link rel="stylesheet" href="login.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="login-page">
+    <div class="login-container">
+      <div class="login-card">
+        <div class="login-header">
+          <div class="login-logo">LUXESTAY<span>.</span></div>
+          <h1>Staff Portal</h1>
+          <p>
+            Please enter your credentials to access the management dashboard.
+          </p>
+        </div>
+
+        <form action="admin.html" class="login-form">
+          <div class="input-group">
+            <label>Employee ID</label>
+            <div class="input-wrapper">
+              <i data-lucide="user"></i>
+              <input type="text" placeholder="LX-8829" required />
+            </div>
+          </div>
+
+          <div class="input-group">
+            <label>Security Password</label>
+            <div class="input-wrapper">
+              <i data-lucide="lock"></i>
+              <input type="password" placeholder="••••••••" required />
+            </div>
+          </div>
+
+          <div class="login-options">
+            <label class="remember-me">
+              <input type="checkbox" /> <span>Remember me</span>
+            </label>
+            <a href="#" class="forgot-pass">Forgot Password?</a>
+          </div>
+
+          <button type="submit" class="btn-login-submit">
+            Authorize Access
+            <i data-lucide="arrow-right"></i>
+          </button>
+        </form>
+
+        <div class="login-footer">
+          <p>System Version 3.1.0 | <a href="index.html">Back to Home</a></p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>

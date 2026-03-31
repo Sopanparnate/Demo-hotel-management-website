@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Staff Portal | LuxeStay Management</title>
+    <link rel="stylesheet" href="staff.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="staff-portal-body">
+    <aside class="staff-sidebar">
+      <div class="sidebar-brand">
+        <i data-lucide="crown"></i>
+        <span>LUXESTAY</span>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="admin.html" class="nav-link"
+          ><i data-lucide="pie-chart"></i> Dashboard</a
+        >
+        <a href="#" class="nav-link"><i data-lucide="bed"></i> Bookings</a>
+        <a href="#" class="nav-link active"
+          ><i data-lucide="users"></i>Room Status</a
+        >
+        <a href="#" class="nav-link"><i data-lucide="settings"></i> Revenue</a>
+        <div class="nav-divider"></div>
+        <a href="index.html" class="nav-link logout-link"
+          ><i data-lucide="log-out"></i> Logout</a
+        >
+      </nav>
+    </aside>
+
+    <main class="staff-content">
+      <header class="staff-header">
+        <div class="header-info">
+          <h1>Room Management</h1>
+          <p>Real-time status of all 15 premier suites.</p>
+        </div>
+        <div class="header-actions">
+          <button class="btn-refresh">
+            <i data-lucide="refresh-cw"></i> Sync Data
+          </button>
+          <div class="staff-badge">
+            <img
+              src="https://ui-avatars.com/api/?name=Staff+Member&background=c5a059&color=fff"
+              alt="Avatar"
+            />
+            <span>Front Desk</span>
+          </div>
+        </div>
+      </header>
+
+      <section class="status-overview">
+        <div class="status-card available">
+          <span class="count">09</span>
+          <span class="label">Available Rooms</span>
+        </div>
+        <div class="status-card occupied">
+          <span class="count">04</span>
+          <span class="label">Occupied</span>
+        </div>
+        <div class="status-card cleaning">
+          <span class="count">02</span>
+          <span class="label">Needs Cleaning</span>
+        </div>
+      </section>
+
+      <section class="data-section">
+        <div class="table-container">
+          <div class="table-header">
+            <h3>Current Occupancy</h3>
+            <div class="table-filters">
+              <input type="text" placeholder="Search Room or Guest..." />
+            </div>
+          </div>
+          <table class="staff-table">
+            <thead>
+              <tr>
+                <th>Room No.</th>
+                <th>Room Type</th>
+                <th>Current Guest</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>101</strong></td>
+                <td>Premium 1BHK</td>
+                <td>Rohan Sharma</td>
+                <td><span class="badge status-occupied">Occupied</span></td>
+                <td>
+                  <button class="btn-edit">
+                    <i data-lucide="more-horizontal"></i>
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>204</strong></td>
+                <td>Luxury Duplex</td>
+                <td>—</td>
+                <td><span class="badge status-available">Available</span></td>
+                <td>
+                  <button class="btn-edit">
+                    <i data-lucide="more-horizontal"></i>
+                  </button>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>302</strong></td>
+                <td>Executive 2BHK</td>
+                <td>Ananya Iyer</td>
+                <td><span class="badge status-cleaning">Cleaning</span></td>
+                <td>
+                  <button class="btn-edit">
+                    <i data-lucide="more-horizontal"></i>
+                  </button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>

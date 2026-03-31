@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Our Concierge | LuxeStay</title>
+    <link rel="stylesheet" href="contact.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body class="contact-experience">
+    <header class="capsule-header">
+      <nav class="nav-capsule">
+        <div class="nav-logo">
+          <div class="logo-circle"><i data-lucide="crown"></i></div>
+          <span>LUXESTAY<span>.</span></span>
+        </div>
+
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#room-grid">Suites</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+          <li><a href="staff.html">Staff</a></li>
+        </ul>
+
+        <div class="nav-action">
+          <a href="booking.html" class="btn-gold-action">
+            <span>Book Now</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="contact-hero">
+      <div class="circle-blur"></div>
+
+      <div class="contact-container">
+        <div class="contact-text-side">
+          <span class="gold-badge">Available 24/7</span>
+          <h1 class="hero-title">
+            Let’s Start Your <span>Luxury</span> Journey.
+          </h1>
+          <p class="hero-desc">
+            Whether it's a special request for a 1BHK or a VIP booking for our
+            Duplex, our team is ready to assist.
+          </p>
+
+          <div class="social-icons">
+            <a href="#"><i data-lucide="instagram"></i></a>
+            <a href="#"><i data-lucide="facebook"></i></a>
+            <a href="#"><i data-lucide="twitter"></i></a>
+          </div>
+        </div>
+
+        <div class="contact-glass-card">
+          <form id="contactForm">
+            <div class="input-row">
+              <div class="field">
+                <label>Full Name</label>
+                <input type="text" placeholder="John Doe" required />
+              </div>
+            </div>
+            <div class="input-row">
+              <div class="field">
+                <label>Email Address</label>
+                <input type="email" placeholder="john@example.com" required />
+              </div>
+            </div>
+            <div class="field">
+              <label>How can we help?</label>
+              <textarea
+                rows="4"
+                placeholder="Tell us about your stay..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn-luxe-send">
+              <span>Send Message</span>
+              <i data-lucide="send"></i>
+            </button>
+          </form>
+
+          <div class="quick-connect">
+            <div class="q-item">
+              <i data-lucide="phone"></i>
+              <span>+91 98765 43210</span>
+            </div>
+            <div class="q-item">
+              <i data-lucide="map-pin"></i>
+              <span>Nagpur, IN</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>

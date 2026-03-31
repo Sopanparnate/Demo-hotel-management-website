@@ -1,0 +1,245 @@
+:root {
+  --primary: #2d3436;
+  --accent: #c5a059; /* Matching your home page gold */
+  --light-gray: #f8f9fa;
+  --white: #ffffff;
+  --text-soft: #636e72;
+}
+
+body.light-booking-theme {
+  margin: 0;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: var(--white);
+  color: var(--primary);
+}
+
+
+.navbar-light {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 20px 0;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+  border-bottom: 1px solid #eee;
+}
+
+.nav-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.logo {
+  font-weight: 800;
+  font-size: 1.4rem;
+  color: var(--primary);
+}
+.logo span {
+  color: var(--accent);
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--text-soft);
+  margin-left: 30px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+.nav-links a.active,
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+.btn-staff {
+  border: 1px solid var(--accent);
+  padding: 8px 20px;
+  border-radius: 50px;
+  color: var(--accent) !important;
+}
+
+
+.booking-split {
+  display: flex;
+  height: 100vh;
+  padding-top: 80px;
+}
+
+
+.visual-panel {
+  flex: 1;
+  background: url("https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=2000&auto=format&fit=crop")
+    center/cover;
+  position: relative;
+  display: none; /* Hidden on small mobile */
+}
+
+@media (min-width: 992px) {
+  .visual-panel {
+    display: block;
+  }
+}
+
+.image-overlay {
+  height: 100%;
+  background: linear-gradient(
+    to right,
+    rgba(255, 255, 255, 0.1),
+    rgba(255, 255, 255, 0.4)
+  );
+  display: flex;
+  align-items: flex-end;
+  padding: 60px;
+}
+
+.floating-info h2 {
+  font-size: 3rem;
+  margin: 15px 0;
+}
+.badge {
+  background: var(--accent);
+  color: white;
+  padding: 5px 12px;
+  border-radius: 5px;
+  font-size: 0.7rem;
+  font-weight: 700;
+}
+
+
+.form-panel {
+  flex: 1;
+  overflow-y: auto;
+  background-color: var(--light-gray);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.booking-form-wrapper {
+  max-width: 500px;
+  width: 100%;
+  background: var(--white);
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.05);
+}
+
+.form-header h3 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+.form-header p {
+  color: var(--text-soft);
+  margin-bottom: 30px;
+}
+
+
+.room-grid-select {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.room-pill {
+  position: relative;
+  flex: 1;
+  cursor: pointer;
+}
+.room-pill input {
+  display: none;
+}
+.room-pill span {
+  display: block;
+  text-align: center;
+  padding: 12px;
+  background: #f1f1f1;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.room-pill input:checked + span {
+  background: var(--accent);
+  color: white;
+}
+
+
+.field {
+  margin-bottom: 20px;
+}
+.field label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+.field input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  font-family: inherit;
+  outline: none;
+}
+
+.field-row {
+  display: flex;
+  gap: 20px;
+}
+
+
+.price-summary-card {
+  background: var(--light-gray);
+  padding: 20px;
+  border-radius: 15px;
+  margin: 30px 0;
+}
+
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: var(--text-soft);
+  font-size: 0.9rem;
+}
+.total-line {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+  font-weight: 800;
+  font-size: 1.2rem;
+  color: var(--primary);
+}
+
+
+.btn-book-now {
+  width: 100%;
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 18px;
+  border-radius: 15px;
+  font-size: 1rem;
+  font-weight: 700;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-book-now:hover {
+  background: var(--accent);
+  transform: translateY(-3px);
+}
